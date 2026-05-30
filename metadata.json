@@ -1,0 +1,6 @@
+{
+  "name": "Haptic Sound",
+  "description": "A modern minimalist music player with immersive, beat-synchronized physical haptic vibrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
